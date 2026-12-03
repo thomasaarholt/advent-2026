@@ -11,8 +11,10 @@ class Solution:
 
     def __init__(self):
         self.data = (
-            pathlib.Path("inputs") / (self.__class__.__name__.lower() + ".txt")
-        ).read_text()
+            (pathlib.Path("inputs") / (self.__class__.__name__.lower() + ".txt"))
+            .read_text()
+            .strip()
+        )
 
     @final
     def run(self) -> Self:
